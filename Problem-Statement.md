@@ -11,7 +11,7 @@ Protected areas (PAs) occupy less than 4% of landmass in India but are plagued w
 
 
 ### Product requirements
-Using a smartphone as a starting point/common platform ???
+Using off the shelf hardware (eg. smartphones) with internet connectivity
 
 * A modular system to detect both gunshots and dynamite blasts
 * Ability to transmit data in real-time
