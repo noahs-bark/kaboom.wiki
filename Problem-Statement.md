@@ -10,7 +10,7 @@ Protected areas (PAs) occupy less than 4% of landmass in India but are plagued w
     Most rivers have experienced or continue to experience dynamite fishing (or blast fishing) as a quick and easy way to kill fish and make money. But this method kills and maims indiscriminately, everything in the blast radius. Apart from being highly destructive to the environment, it also robs the livelihood of traditional fishermen for years to come.
 
 
-### Methods-
+### Methods
 Using a smartphone as a starting point ???
 
 * A modular system to detect both gunshots and dynamite blasts
