@@ -19,3 +19,8 @@ Using a smartphone as a starting point ???
 * Weather-proof to withstand the elements
 * Ability to work in areas without network coverage
 
+End-users-
+
+Forest Department
+Researchers
+
