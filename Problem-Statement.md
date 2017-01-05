@@ -29,3 +29,7 @@ Using low cost off the shelf hardware (eg. smartphones)
 2. Researchers
 3. Conservation groups
 
+###Resources
+1. Rain forest connection: 
+- https://rfcx.org/
+- https://github.com/rfcx
