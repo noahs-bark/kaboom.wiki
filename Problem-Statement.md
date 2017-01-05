@@ -31,5 +31,4 @@ Using low cost off the shelf hardware (eg. smartphones)
 
 ###Resources
 1. Rain forest connection: 
-https://rfcx.org/
-https://github.com/rfcx
+https://rfcx.org/; https://github.com/rfcx
