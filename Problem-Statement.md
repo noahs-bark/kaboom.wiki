@@ -12,7 +12,7 @@ Protected areas (PAs) occupy less than 4% of landmass in India but are plagued w
 *     The other threat on similar lines is the use of explosives to kill fish and other aquatic fauna
     Most rivers have experienced or continue to experience dynamite fishing (or blast fishing) as a quick and easy way to kill fish and make money. But this method kills and maims indiscriminately, everything in the blast radius. Apart from being highly destructive to the environment, it also robs the livelihood of traditional fishermen for years to come.
 
-There is a need for a technology based solution that can address these needs.
+There is a need for a technology based solution that can address these threats.
 
 ### Product requirements
 Using low cost off the shelf hardware (eg. smartphones) 
